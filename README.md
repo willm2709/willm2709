@@ -1,43 +1,27 @@
 # 👋 Olá! Eu sou o William Moreira
 
-💻 Analista de TI | Evoluindo para Desenvolvimento Backend  
-🎯 Foco em APIs REST, Python, C# e automação de processos  
-📚 Estudando constantemente arquitetura, banco de dados e boas práticas de desenvolvimento
+💻 Analista de TI | Infraestrutura e Modern Work
+🎯 Foco em Microsoft 365, Entra ID, Intune e Active Directory
+📚 Estudando Windows Server, Azure e administração de nuvem
 
 ---
 
 ## 🚀 Sobre mim
 
-Sou Analista de TI, atuando com suporte a sistemas, administração de ambientes Microsoft (Microsoft 365, Entra ID, Intune) e automação de processos com Power Automate e Python.
+Sou Analista de TI, atuando com suporte a sistemas e administração de ambientes Microsoft (Microsoft 365, Entra ID, Intune e Active Directory). Também construo dashboards em Power BI, da consulta SQL ao visual final.
 
-Venho me aprofundando em desenvolvimento backend, com foco em construção de APIs REST, integração com bancos de dados relacionais e boas práticas de código. Tenho experiência prática com Python, C# e versionamento com Git/GitHub.
-
-Gosto de entender não só "como fazer", mas "por que fazer" — isso tem fortalecido minha forma de resolver problemas de forma mais estruturada.
+Estou construindo minha base em infraestrutura e cloud, documentando meus estudos em laboratórios práticos. Gosto de entender não só "como fazer", mas "por que fazer".
 
 ## 🔭 Atualmente
 
-- Aprofundando conhecimentos em APIs REST e arquitetura backend
-- Estudando Microsoft Entra ID e administração de identidade
-- Construindo projetos práticos em Python (FastAPI) e C# (.NET)
+- Montando laboratórios de Windows Server e Active Directory: [infra-labs](https://github.com/willm2709/infra-labs)
+- Estudando Azure e administração de nuvem (meta: AZ-104)
+- Aprofundando Microsoft Entra ID, Intune e Modern Work
 
----
-## 🛠️ Tecnologias e Ferramentas
+## 🛠️ Tecnologias e ferramentas
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="60" alt="azure logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="60" alt="csharp logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="60" alt="mysql logo" />
-</div>
+- **Experiência:** Microsoft 365, Entra ID, Intune, Active Directory, SAP, Power BI, SQL
+- **Em estudo:** Windows Server, PowerShell, Azure
 
 
 <div align="center">
