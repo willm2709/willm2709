@@ -1,7 +1,9 @@
 # 👋 Olá! Eu sou o William Moreira
 
 💻 Analista de TI | Infraestrutura e Modern Work
+
 🎯 Foco em Microsoft 365, Entra ID, Intune e Active Directory
+
 📚 Estudando Windows Server, Azure e administração de nuvem
 
 ---
